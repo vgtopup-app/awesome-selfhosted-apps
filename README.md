@@ -59,6 +59,7 @@ A curated list of **59+** awesome Self-Hosted resources, libraries, tools and pr
 
 ## Development & DevOps
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
 - [Gitea](https://github.com/go-gitea/gitea) — Lightweight self-hosted Git service with CI/CD.
 - [Forgejo](https://github.com/forgejo/forgejo) — Community-driven self-hosted Git forge.
 - [GitLab CE](https://gitlab.com/gitlab-org/gitlab-foss) — Open-source DevOps platform with Git repository management.
